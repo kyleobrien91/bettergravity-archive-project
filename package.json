@@ -1,0 +1,22 @@
+{
+  "name": "bettergravity-archive-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone BetterGravity plugin to archive and unarchive Antigravity projects without touching files on disk.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint archive-project/index.js tests scripts",
+    "validate:catalogue": "node scripts/validate-catalogue.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0",
+    "globals": "^15.14.0",
+    "typescript": "^5.7.0"
+  }
+}

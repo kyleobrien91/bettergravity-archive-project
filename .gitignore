@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+coverage/
+.codegraph/
+.DS_Store
+Thumbs.db
+*_report.md
+design_draft.md
+concepts_brief.md
